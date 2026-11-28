@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+!DOCTYPE html>
 <html>
 <head>
   <title>Click Me!</title>
@@ -39,21 +39,16 @@
 
   <div id="video-box">
     <h1>GET RICKROLLED!</h1>
-    <iframe 
-      id="rickroll-video"
-      width="560" 
-      height="315" 
-      src="" 
-      allow="autoplay; encrypted-media" 
-      allowfullscreen>
-    </iframe>
+    <video id="rickroll-video" width="560" controls>
+      <source src="https://archive.org" type="video/mp4">
+    </video>
   </div>
 
   <script>
     function rickroll() {
       document.getElementById("bait").style.display = "none";
       document.getElementById("video-box").style.display = "block";
-      document.getElementById("rickroll-video").src = "https://youtube.com";
+      document.getElementById("rickroll-video").play();
     }
   </script>
 
