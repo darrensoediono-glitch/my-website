@@ -1,29 +1,61 @@
- !DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
-  <title>My First Website</title>
+  <title>Click Me!</title>
   <style>
     body {
       background-color: #1e1e2e;
       color: white;
       font-family: Arial, sans-serif;
       text-align: center;
-      padding-top: 50px;
+      padding-top: 80px;
     }
     button {
-      background-color: #4caf50;
+      background-color: #ff4757;
       color: white;
-      padding: 15px 25px;
-      font-size: 18px;
+      padding: 20px 35px;
+      font-size: 24px;
+      font-weight: bold;
       border: none;
-      border-radius: 8px;
+      border-radius: 12px;
       cursor: pointer;
+    }
+    button:hover {
+      background-color: #ff6b81;
+    }
+    #video-box {
+      display: none;
+      margin-top: 20px;
     }
   </style>
 </head>
 <body>
-  <h1>Welcome to My Website!</h1>
-  <p>I built this myself.</p>
-  <button onclick="alert('You clicked the button!')">Click Me</button>
+
+  <div id="bait">
+    <h1>Click on me!</h1>
+    <p>Trust me, nothing weird will happen.</p>
+    <button onclick="rickroll()">Click on Me</button>
+  </div>
+
+  <div id="video-box">
+    <h1>GET RICKROLLED!</h1>
+    <iframe 
+      id="rickroll-video"
+      width="560" 
+      height="315" 
+      src="" 
+      allow="autoplay; encrypted-media" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <script>
+    function rickroll() {
+      document.getElementById("bait").style.display = "none";
+      document.getElementById("video-box").style.display = "block";
+      document.getElementById("rickroll-video").src = "https://youtube.com";
+    }
+  </script>
+
 </body>
 </html>
